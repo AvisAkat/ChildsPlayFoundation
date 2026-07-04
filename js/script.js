@@ -349,7 +349,156 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
 
-  /* ---- 10. SMOOTH SCROLLING for anchor links ---- */
+  /* ---- 10. CAROUSEL SLIDER ---- */
+  (function initCarousel() {
+    const carouselWrapper = document.querySelector('.carousel-wrapper');
+    if (!carouselWrapper) return;
+
+    const slides = carouselWrapper.querySelectorAll('.carousel-slide');
+    const prevBtn = carouselWrapper.querySelector('.carousel-prev');
+    const nextBtn = carouselWrapper.querySelector('.carousel-next');
+    const dots = carouselWrapper.querySelectorAll('.carousel-dot');
+    const progressBar = carouselWrapper.querySelector('.carousel-progress-bar');
+
+    if (slides.length === 0) return;
+
+    let currentSlide = 0;
+    let autoPlayInterval;
+    let progressInterval;
+    const autoPlayDelay = 5000; // 5 seconds per slide
+    const progressUpdateRate = 50; // update progress every 50ms
+    let progress = 0;
+
+    function goToSlide(index) {
+      // Remove active class from current slide and dot
+      slides[currentSlide].classList.remove('active');
+      dots[currentSlide].classList.remove('active');
+
+      // Handle wrapping
+      if (index < 0) {
+        currentSlide = slides.length - 1;
+      } else if (index >= slides.length) {
+        currentSlide = 0;
+      } else {
+        currentSlide = index;
+      }
+
+      // Add active class to new slide and dot
+      slides[currentSlide].classList.add('active');
+      dots[currentSlide].classList.add('active');
+
+      // Reset progress
+      resetProgress();
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentSlide - 1);
+    }
+
+    function resetProgress() {
+      progress = 0;
+      if (progressBar) {
+        progressBar.style.width = '0%';
+      }
+    }
+
+    function updateProgress() {
+      progress += progressUpdateRate;
+      const percentage = (progress / autoPlayDelay) * 100;
+      if (progressBar) {
+        progressBar.style.width = Math.min(percentage, 100) + '%';
+      }
+      if (progress >= autoPlayDelay) {
+        nextSlide();
+      }
+    }
+
+    function startAutoPlay() {
+      resetProgress();
+      autoPlayInterval = setInterval(updateProgress, progressUpdateRate);
+    }
+
+    function stopAutoPlay() {
+      clearInterval(autoPlayInterval);
+    }
+
+    // Event listeners for arrows
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function () {
+        stopAutoPlay();
+        prevSlide();
+        startAutoPlay();
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        stopAutoPlay();
+        nextSlide();
+        startAutoPlay();
+      });
+    }
+
+    // Event listeners for dots
+    dots.forEach(function (dot, index) {
+      dot.addEventListener('click', function () {
+        stopAutoPlay();
+        goToSlide(index);
+        startAutoPlay();
+      });
+    });
+
+    // Keyboard navigation
+    carouselWrapper.setAttribute('tabindex', '0');
+    carouselWrapper.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') {
+        stopAutoPlay();
+        prevSlide();
+        startAutoPlay();
+      } else if (e.key === 'ArrowRight') {
+        stopAutoPlay();
+        nextSlide();
+        startAutoPlay();
+      }
+    });
+
+    // Touch / Swipe support
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const swipeThreshold = 50;
+
+    carouselWrapper.addEventListener('touchstart', function (e) {
+      touchStartX = e.changedTouches[0].screenX;
+      stopAutoPlay();
+    }, { passive: true });
+
+    carouselWrapper.addEventListener('touchend', function (e) {
+      touchEndX = e.changedTouches[0].screenX;
+      const diff = touchStartX - touchEndX;
+      if (Math.abs(diff) > swipeThreshold) {
+        if (diff > 0) {
+          nextSlide();
+        } else {
+          prevSlide();
+        }
+      }
+      startAutoPlay();
+    }, { passive: true });
+
+    // Pause on hover
+    carouselWrapper.addEventListener('mouseenter', stopAutoPlay);
+    carouselWrapper.addEventListener('mouseleave', startAutoPlay);
+
+    // Start auto-play
+    startAutoPlay();
+  })();
+
+
+  /* ---- 11. SMOOTH SCROLLING for anchor links ---- */
   document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
     anchor.addEventListener('click', function (e) {
       const targetId = this.getAttribute('href');

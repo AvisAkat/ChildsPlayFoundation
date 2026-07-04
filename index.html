@@ -14,6 +14,10 @@
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 
+  <!-- Icons -->
+  <link rel="stylesheet" type="text/css" href="css/icon-font.min.css" />
+
+
   <style>
     /* Fade-in keyframe for gallery filter animation */
     @keyframes fadeIn {
@@ -104,13 +108,97 @@
     </div>
   </section>
 
+  <!-- ============ CAROUSEL SECTION ============ -->
+  <section class="section carousel-section" id="carousel">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Our Community</span>
+        <h2>Moments That Matter</h2>
+        <p>See the joy, learning, and growth happening every day at Child's Play Foundation.</p>
+      </div>
+
+      <div class="carousel-wrapper fade-in">
+        <!-- Carousel Track -->
+        <div class="carousel-track">
+          <!-- Slide 1 -->
+          <div class="carousel-slide active">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=1200&h=600&fit=crop"
+                 alt="Happy children smiling and learning together in a bright classroom">
+            <div class="carousel-caption">
+              <h3>Learning Together</h3>
+              <p>Children discovering the joy of knowledge in a supportive environment.</p>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=1200&h=600&fit=crop"
+                 alt="Children creating colorful artwork during a creative arts workshop">
+            <div class="carousel-caption">
+              <h3>Creative Arts Workshop</h3>
+              <p>Expressing creativity and building confidence through art and imagination.</p>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&h=600&fit=crop"
+                 alt="Children playing together outdoors during a community sports event">
+            <div class="carousel-caption">
+              <h3>Community Fun Day</h3>
+              <p>Building friendships and teamwork through outdoor activities and play.</p>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&h=600&fit=crop"
+                 alt="Children reading books together during a group literacy session">
+            <div class="carousel-caption">
+              <h3>Reading &amp; Literacy</h3>
+              <p>Opening new worlds through books and developing a love for reading.</p>
+            </div>
+          </div>
+
+          <!-- Slide 5 -->
+          <div class="carousel-slide">
+            <img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?w=1200&h=600&fit=crop"
+                 alt="Children laughing and enjoying a group activity in the park">
+            <div class="carousel-caption">
+              <h3>Happy Moments</h3>
+              <p>Creating memories and smiles that last a lifetime.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button class="carousel-arrow carousel-prev" aria-label="Previous slide">&#10094;</button>
+        <button class="carousel-arrow carousel-next" aria-label="Next slide">&#10095;</button>
+
+        <!-- Dot Indicators -->
+        <div class="carousel-dots">
+          <button class="carousel-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+          <button class="carousel-dot" data-slide="1" aria-label="Go to slide 2"></button>
+          <button class="carousel-dot" data-slide="2" aria-label="Go to slide 3"></button>
+          <button class="carousel-dot" data-slide="3" aria-label="Go to slide 4"></button>
+          <button class="carousel-dot" data-slide="4" aria-label="Go to slide 5"></button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="carousel-progress">
+          <div class="carousel-progress-bar"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ ABOUT PREVIEW SECTION ============ -->
   <section class="section about-preview" id="about-preview">
     <div class="container">
       <!-- Image Side -->
       <div class="image-section fade-in">
         <div class="main-image">
-          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&h=450&fit=crop" 
+          <img src="images/about-preview-image.jpeg" 
                alt="Children reading books together during an educational activity session">
         </div>
         <div class="experience-badge">
@@ -124,7 +212,7 @@
         <span class="section-label">Who We Are</span>
         <h2>Building a Stronger Community, One Child at a Time</h2>
         <p>
-          Bright Horizons Community Organization was founded with a simple belief: 
+          Child's Play Foundation was founded with a simple belief: 
           every child deserves access to quality support, guidance, and opportunities 
           to grow. We work hand-in-hand with families and local partners to create 
           meaningful programs that nurture young minds and build confidence.
@@ -175,7 +263,7 @@
       <div class="mission-cards">
         <!-- Card 1: Education Support -->
         <div class="mission-card fade-in">
-          <div class="card-icon icon-blue">&#128218;</div>
+          <div class="card-icon icon-blue"><img src="images/icons/Graduate-Hat.png"></div>
           <h3>Education Support</h3>
           <p>
             We provide free tutoring, homework assistance, and literacy programs 
@@ -185,7 +273,7 @@
 
         <!-- Card 2: Community Development -->
         <div class="mission-card fade-in">
-          <div class="card-icon icon-orange">&#127968;</div>
+          <div class="card-icon icon-orange"><img src="images/icons/office.png"></div>
           <h3>Community Development</h3>
           <p>
             Through workshops, events, and partnerships, we strengthen community 
@@ -195,7 +283,7 @@
 
         <!-- Card 3: Child Well-being -->
         <div class="mission-card fade-in">
-          <div class="card-icon icon-green">&#128155;</div>
+          <div class="card-icon icon-green"><img src="images/icons/children-care.png"></div>
           <h3>Child Well-being</h3>
           <p>
             We prioritize the emotional, physical, and social well-being of every 
@@ -217,22 +305,22 @@
 
       <div class="stats-grid">
         <div class="stat-item fade-in">
-          <div class="stat-icon">&#128118;</div>
+          <div class="stat-icon"><img src="images/icons/boy.png"></div>
           <div class="stat-number" data-target="300" data-suffix="+">0</div>
           <div class="stat-label">Children Supported</div>
         </div>
         <div class="stat-item fade-in">
-          <div class="stat-icon">&#127968;</div>
+          <div class="stat-icon"><img src="images/icons/university.png"></div>
           <div class="stat-number" data-target="10" data-suffix="+">0</div>
           <div class="stat-label">Community Programs</div>
         </div>
         <div class="stat-item fade-in">
-          <div class="stat-icon">&#128197;</div>
+          <div class="stat-icon"><img src="images/icons/date.png"></div>
           <div class="stat-number" data-target="5" data-suffix="">0</div>
           <div class="stat-label">Years of Service</div>
         </div>
         <div class="stat-item fade-in">
-          <div class="stat-icon">&#127891;</div>
+          <div class="stat-icon"><img src="images/icons/graffiti.png" alt=""></div>
           <div class="stat-number" data-target="50" data-suffix="+">0</div>
           <div class="stat-label">Events Hosted</div>
         </div>
@@ -253,11 +341,11 @@
         <!-- Activity Card 1 -->
         <div class="activity-card fade-in">
           <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=500&h=300&fit=crop" 
+            <img src="images/recent-acitivity-image-1.jpeg" 
                  alt="Children participating in a group reading session at the community center">
           </div>
           <div class="card-body">
-            <span class="card-date">&#128197; January 2026</span>
+            <span class="card-date"><img src="images/icons/date-2.png" style="width: 17px; height: 17px;margin-right: 7px;"> January 2026</span>
             <h3>Summer Reading Challenge</h3>
             <p>
               Over 60 children participated in our annual reading challenge, 
@@ -269,11 +357,11 @@
         <!-- Activity Card 2 -->
         <div class="activity-card fade-in">
           <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=500&h=300&fit=crop" 
+            <img src="images/recent-acitivity-image-2.jpeg" 
                  alt="Children painting and creating art during a creative workshop">
           </div>
           <div class="card-body">
-            <span class="card-date">&#128197; December 2025</span>
+            <span class="card-date"><img src="images/icons/date-2.png" style="width: 17px; height: 17px;margin-right: 7px;"> April 2026</span>
             <h3>Creative Arts Workshop</h3>
             <p>
               Children unleashed their creativity through painting, drawing, and 
@@ -285,11 +373,11 @@
         <!-- Activity Card 3 -->
         <div class="activity-card fade-in">
           <div class="card-image">
-            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=500&h=300&fit=crop" 
+            <img src="images/recent-acitivity-image-3.jpeg" 
                  alt="Children outdoors participating in a community sports day event">
           </div>
           <div class="card-body">
-            <span class="card-date">&#128197; November 2025</span>
+            <span class="card-date"><img src="images/icons/date-2.png" style="width: 17px; height: 17px;margin-right: 7px;"> November 2025</span>
             <h3>Community Sports Day</h3>
             <p>
               A fun-filled day of outdoor activities and friendly competitions that 
@@ -311,10 +399,10 @@
       </p>
       <div class="cta-buttons">
         <a href="gallery.html" class="btn btn-primary">
-          See Our Gallery &#128247;
+          See Our Gallery <img src="images/icons/images-icon.png" style="width: 20px; height: 17px;margin-right: 7px;">
         </a>
         <a href="contact.html" class="btn btn-orange">
-          Contact Us &#128231;
+          Contact Us <img src="images/icons/mail-03.png" style="width: 20px; height: 24px;margin-right: 7px;">
         </a>
       </div>
     </div>
@@ -327,17 +415,17 @@
         <!-- Column 1: About -->
         <div class="footer-col footer-about">
           <div class="footer-logo">
-            <div class="logo-icon">&#9733;</div>
-            Bright Horizons
+            <img src="images/logo-icon.jpeg" alt="Child's Play Foundation Logo" class="logo-image logo-icon">
+            Child's Play Foundation
           </div>
           <p>
             Creating brighter futures for children in our community through 
             education, mentorship, and unwavering support. Every child matters.
           </p>
           <div class="social-links">
-            <a href="#" aria-label="Facebook">&#102;</a>
-            <a href="#" aria-label="Instagram">&#105;</a>
-            <a href="#" aria-label="WhatsApp">&#119;</a>
+            <a href="#" aria-label="Facebook" title="facebook">&#102;</a>
+            <a href="#" aria-label="Instagram" title="instagram"><img src="images/icons/instagram-sm.png" alt="Instagram" style="width: 17px; height: 17px;"></a>
+            <a href="#" aria-label="LinkedIn" title="linkedin">in</a>
           </div>
         </div>
 
@@ -367,20 +455,16 @@
         <div class="footer-col footer-contact">
           <h3>Contact Us</h3>
           <p>
-            <span class="contact-icon">&#128205;</span>
-            123 Community Lane, Springfield, IL 62701
+            <span class="contact-icon"><img src="images/icons/location-02.png" style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            East Legon
           </p>
           <p>
-            <span class="contact-icon">&#128222;</span>
-            +1 (555) 123-4567
+            <span class="contact-icon"><img src="images/icons/contact.png" style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            +233 (0) 123 - 456 - 789
           </p>
           <p>
-            <span class="contact-icon">&#9993;</span>
-            info@brighthorizons.org
-          </p>
-          <p>
-            <span class="contact-icon">&#128336;</span>
-            Mon - Fri: 8:00 AM - 5:00 PM
+            <span class="contact-icon"><img src="images/icons/mail-03.png" style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            info@childsplayfoundation.org
           </p>
         </div>
       </div>
@@ -389,7 +473,7 @@
     <!-- Footer Bottom -->
     <div class="footer-bottom">
       <div class="container">
-        <p>&copy; 2026 Bright Horizons Community Organization. All rights reserved.</p>
+        <p>&copy; 2026 Child's Play Foundation. All rights reserved.</p>
       </div>
     </div>
   </footer>
