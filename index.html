@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Child's Play Foundation - Creating brighter futures for every child through education, mentorship, and community support.">
+  <title>Child's Play Foundation</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Fade-in keyframe for gallery filter animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Child's Play Foundation Home">
+        <!-- <div class="logo-icon">&#9733;</div> -->
+        <img src="images/logo-icon.jpeg" alt="Child's Play Foundation Logo" class="logo-image logo-icon">
+        Child's<span>Play</span> Foundation
+      </a>
+
+      <!-- Navigation Links -->
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <!-- Hamburger Menu Button -->
+      <div class="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="nav-overlay"></div>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <!-- Hero Text Content -->
+      <div class="hero-content fade-in">
+        <span class="hero-badge">&#127774; Empowering Children Since 2019</span>
+        <h1>Creating <span>Brighter Futures</span> for Every Child</h1>
+        <p>
+          We are a community-driven organization dedicated to supporting children through 
+          education, mentorship, and enrichment programs. Every child deserves the 
+          opportunity to thrive and reach their full potential.
+        </p>
+        <div class="hero-buttons">
+          <a href="about.html" class="btn btn-primary">
+            Learn More &#8594;
+          </a>
+          <a href="gallery.html" class="btn btn-secondary">
+            See Our Gallery
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="hero-image fade-in">
+        <div class="image-wrapper">
+          <!-- <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=700&h=500&fit=crop" 
+               alt="Happy children learning together in a bright classroom environment"> -->
+          <img src="images/hero-image.jpeg" 
+               alt="Happy children learning together in a bright classroom environment">
+        </div>
+
+        <!-- Floating Cards -->
+        <div class="floating-card card-1">
+          <div class="card-icon blue">&#128218;</div>
+          <div class="card-text">
+            <strong>Education First</strong>
+            <span>Building knowledge</span>
+          </div>
+        </div>
+        <div class="floating-card card-2">
+          <div class="card-icon orange">&#127752;</div>
+          <div class="card-text">
+            <strong>Happy Children</strong>
+            <span>Bright smiles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT PREVIEW SECTION ============ -->
+  <section class="section about-preview" id="about-preview">
+    <div class="container">
+      <!-- Image Side -->
+      <div class="image-section fade-in">
+        <div class="main-image">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600&h=450&fit=crop" 
+               alt="Children reading books together during an educational activity session">
+        </div>
+        <div class="experience-badge">
+          <div class="number">5+</div>
+          <div class="text">Years of Service</div>
+        </div>
+      </div>
+
+      <!-- Content Side -->
+      <div class="content-section fade-in">
+        <span class="section-label">Who We Are</span>
+        <h2>Building a Stronger Community, One Child at a Time</h2>
+        <p>
+          Bright Horizons Community Organization was founded with a simple belief: 
+          every child deserves access to quality support, guidance, and opportunities 
+          to grow. We work hand-in-hand with families and local partners to create 
+          meaningful programs that nurture young minds and build confidence.
+        </p>
+        <p>
+          From after-school tutoring and creative workshops to community events 
+          and mentorship programs, we are committed to making a lasting difference 
+          in the lives of the children we serve.
+        </p>
+
+        <!-- Feature Checklist -->
+        <div class="features">
+          <div class="feature-item">
+            <span class="check-icon">&#10003;</span>
+            Free Educational Programs
+          </div>
+          <div class="feature-item">
+            <span class="check-icon">&#10003;</span>
+            Safe &amp; Supportive Environment
+          </div>
+          <div class="feature-item">
+            <span class="check-icon">&#10003;</span>
+            Community-Focused
+          </div>
+          <div class="feature-item">
+            <span class="check-icon">&#10003;</span>
+            Child-Centered Approach
+          </div>
+        </div>
+
+        <a href="about.html" class="btn btn-primary">
+          Read More &#8594;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR MISSION SECTION ============ -->
+  <section class="section section-alt" id="mission">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">What Drives Us</span>
+        <h2>Our Mission Areas</h2>
+        <p>We focus our efforts on key areas that create the greatest impact for children and the community.</p>
+      </div>
+
+      <!-- Mission Cards -->
+      <div class="mission-cards">
+        <!-- Card 1: Education Support -->
+        <div class="mission-card fade-in">
+          <div class="card-icon icon-blue">&#128218;</div>
+          <h3>Education Support</h3>
+          <p>
+            We provide free tutoring, homework assistance, and literacy programs 
+            to help children succeed academically and develop a lifelong love of learning.
+          </p>
+        </div>
+
+        <!-- Card 2: Community Development -->
+        <div class="mission-card fade-in">
+          <div class="card-icon icon-orange">&#127968;</div>
+          <h3>Community Development</h3>
+          <p>
+            Through workshops, events, and partnerships, we strengthen community 
+            bonds and create safe spaces where children and families can connect and grow together.
+          </p>
+        </div>
+
+        <!-- Card 3: Child Well-being -->
+        <div class="mission-card fade-in">
+          <div class="card-icon icon-green">&#128155;</div>
+          <h3>Child Well-being</h3>
+          <p>
+            We prioritize the emotional, physical, and social well-being of every 
+            child through mentorship, counseling support, and wellness activities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMPACT / STATS SECTION ============ -->
+  <section class="impact-section" id="impact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label" style="background: rgba(255,255,255,0.2); color: #fff;">Our Impact</span>
+        <h2 style="color: #fff;">Making a Real Difference</h2>
+        <p style="color: rgba(255,255,255,0.85);">Numbers that reflect our commitment to the community.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-item fade-in">
+          <div class="stat-icon">&#128118;</div>
+          <div class="stat-number" data-target="300" data-suffix="+">0</div>
+          <div class="stat-label">Children Supported</div>
+        </div>
+        <div class="stat-item fade-in">
+          <div class="stat-icon">&#127968;</div>
+          <div class="stat-number" data-target="10" data-suffix="+">0</div>
+          <div class="stat-label">Community Programs</div>
+        </div>
+        <div class="stat-item fade-in">
+          <div class="stat-icon">&#128197;</div>
+          <div class="stat-number" data-target="5" data-suffix="">0</div>
+          <div class="stat-label">Years of Service</div>
+        </div>
+        <div class="stat-item fade-in">
+          <div class="stat-icon">&#127891;</div>
+          <div class="stat-number" data-target="50" data-suffix="+">0</div>
+          <div class="stat-label">Events Hosted</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RECENT ACTIVITIES SECTION ============ -->
+  <section class="section" id="activities">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">What's Happening</span>
+        <h2>Recent Activities</h2>
+        <p>Stay updated with our latest programs and community events making a difference.</p>
+      </div>
+
+      <div class="activities-grid">
+        <!-- Activity Card 1 -->
+        <div class="activity-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=500&h=300&fit=crop" 
+                 alt="Children participating in a group reading session at the community center">
+          </div>
+          <div class="card-body">
+            <span class="card-date">&#128197; January 2026</span>
+            <h3>Summer Reading Challenge</h3>
+            <p>
+              Over 60 children participated in our annual reading challenge, 
+              exploring new worlds through books and developing strong literacy skills.
+            </p>
+          </div>
+        </div>
+
+        <!-- Activity Card 2 -->
+        <div class="activity-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=500&h=300&fit=crop" 
+                 alt="Children painting and creating art during a creative workshop">
+          </div>
+          <div class="card-body">
+            <span class="card-date">&#128197; December 2025</span>
+            <h3>Creative Arts Workshop</h3>
+            <p>
+              Children unleashed their creativity through painting, drawing, and 
+              crafting at our monthly arts workshop, building confidence and self-expression.
+            </p>
+          </div>
+        </div>
+
+        <!-- Activity Card 3 -->
+        <div class="activity-card fade-in">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=500&h=300&fit=crop" 
+                 alt="Children outdoors participating in a community sports day event">
+          </div>
+          <div class="card-body">
+            <span class="card-date">&#128197; November 2025</span>
+            <h3>Community Sports Day</h3>
+            <p>
+              A fun-filled day of outdoor activities and friendly competitions that 
+              promoted teamwork, physical fitness, and community spirit among children.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CALL TO ACTION SECTION ============ -->
+  <section class="cta-section" id="cta">
+    <div class="container fade-in">
+      <h2>Discover How We're Changing Lives</h2>
+      <p>
+        Explore our programs, see the smiles, and learn more about how our community 
+        comes together to support every child's journey.
+      </p>
+      <div class="cta-buttons">
+        <a href="gallery.html" class="btn btn-primary">
+          See Our Gallery &#128247;
+        </a>
+        <a href="contact.html" class="btn btn-orange">
+          Contact Us &#128231;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Column 1: About -->
+        <div class="footer-col footer-about">
+          <div class="footer-logo">
+            <div class="logo-icon">&#9733;</div>
+            Bright Horizons
+          </div>
+          <p>
+            Creating brighter futures for children in our community through 
+            education, mentorship, and unwavering support. Every child matters.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">&#102;</a>
+            <a href="#" aria-label="Instagram">&#105;</a>
+            <a href="#" aria-label="WhatsApp">&#119;</a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Programs -->
+        <div class="footer-col">
+          <h3>Our Programs</h3>
+          <ul>
+            <li><a href="about.html">Education Support</a></li>
+            <li><a href="about.html">Mentorship</a></li>
+            <li><a href="about.html">Community Events</a></li>
+            <li><a href="about.html">Skills Development</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact Info -->
+        <div class="footer-col footer-contact">
+          <h3>Contact Us</h3>
+          <p>
+            <span class="contact-icon">&#128205;</span>
+            123 Community Lane, Springfield, IL 62701
+          </p>
+          <p>
+            <span class="contact-icon">&#128222;</span>
+            +1 (555) 123-4567
+          </p>
+          <p>
+            <span class="contact-icon">&#9993;</span>
+            info@brighthorizons.org
+          </p>
+          <p>
+            <span class="contact-icon">&#128336;</span>
+            Mon - Fri: 8:00 AM - 5:00 PM
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Bright Horizons Community Organization. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Button -->
+  <button class="scroll-top" aria-label="Scroll to top">&#8593;</button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

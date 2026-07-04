@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse our gallery of children learning, playing, and thriving through our community programs and events.">
+  <title>Gallery - Bright Horizons Community Organization</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Bright Horizons Home">
+        <div class="logo-icon">&#9733;</div>
+        Bright<span>Horizons</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Gallery</h1>
+      <p>Moments of joy, learning, and community captured through our programs and events.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY SECTION ============ -->
+  <section class="section" id="gallery">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="gallery-filters fade-in">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="education">Education</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="activities">Activities</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+
+        <!-- Image 1 - Education -->
+        <div class="gallery-item fade-in" data-category="education">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&h=375&fit=crop" 
+               alt="Children sitting at desks reading books during a classroom study session">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Classroom Study Session</p>
+          </div>
+        </div>
+
+        <!-- Image 2 - Events -->
+        <div class="gallery-item fade-in" data-category="events">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=500&h=375&fit=crop" 
+               alt="Children and families gathering at a community celebration event">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Community Celebration</p>
+          </div>
+        </div>
+
+        <!-- Image 3 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=500&h=375&fit=crop" 
+               alt="Children painting and creating colorful artwork during an art workshop">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Creative Arts Workshop</p>
+          </div>
+        </div>
+
+        <!-- Image 4 - Education -->
+        <div class="gallery-item fade-in" data-category="education">
+          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=500&h=375&fit=crop" 
+               alt="A group of children reading books together in a library corner">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Library Reading Hour</p>
+          </div>
+        </div>
+
+        <!-- Image 5 - Events -->
+        <div class="gallery-item fade-in" data-category="events">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=500&h=375&fit=crop" 
+               alt="Children participating in outdoor games and sports activities">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Sports Day Fun</p>
+          </div>
+        </div>
+
+        <!-- Image 6 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=500&h=375&fit=crop" 
+               alt="Children working together on a hands-on science project">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Science Discovery</p>
+          </div>
+        </div>
+
+        <!-- Image 7 - Education -->
+        <div class="gallery-item fade-in" data-category="education">
+          <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=500&h=375&fit=crop" 
+               alt="A mentor helping a student with homework during an after-school session">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Tutoring Session</p>
+          </div>
+        </div>
+
+        <!-- Image 8 - Events -->
+        <div class="gallery-item fade-in" data-category="events">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&h=375&fit=crop" 
+               alt="Community members and children enjoying a neighborhood festival together">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Neighborhood Festival</p>
+          </div>
+        </div>
+
+        <!-- Image 9 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&h=375&fit=crop" 
+               alt="Children learning to play musical instruments during a music workshop">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Music Workshop</p>
+          </div>
+        </div>
+
+        <!-- Image 10 - Education -->
+        <div class="gallery-item fade-in" data-category="education">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&h=375&fit=crop" 
+               alt="Children focused on learning activities at a brightly decorated classroom">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Learning Together</p>
+          </div>
+        </div>
+
+        <!-- Image 11 - Events -->
+        <div class="gallery-item fade-in" data-category="events">
+          <img src="https://images.unsplash.com/photo-1536337005238-94b997371b40?w=500&h=375&fit=crop" 
+               alt="Children and mentors gathering for a group photo at an awards ceremony">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Awards Ceremony</p>
+          </div>
+        </div>
+
+        <!-- Image 12 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?w=500&h=375&fit=crop" 
+               alt="Children planting seedlings in a community garden project">
+          <div class="overlay">
+            <div class="zoom-icon">&#128269;</div>
+            <p>Community Garden</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIGHTBOX MODAL ============ -->
+  <div class="lightbox" role="dialog" aria-label="Image lightbox">
+    <button class="lightbox-close" aria-label="Close lightbox">&#10005;</button>
+    <button class="lightbox-nav lightbox-prev" aria-label="Previous image">&#8592;</button>
+    <img src="" alt="">
+    <button class="lightbox-nav lightbox-next" aria-label="Next image">&#8594;</button>
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <!-- ============ CTA SECTION ============ -->
+  <section class="cta-section">
+    <div class="container fade-in">
+      <h2>Want to Learn More About Us?</h2>
+      <p>
+        We'd love to hear from you. Reach out to learn more about our programs 
+        and how we support the children in our community.
+      </p>
+      <div class="cta-buttons">
+        <a href="about.html" class="btn btn-secondary">
+          About Us &#8594;
+        </a>
+        <a href="contact.html" class="btn btn-orange">
+          Contact Us &#128231;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <div class="footer-logo">
+            <div class="logo-icon">&#9733;</div>
+            Bright Horizons
+          </div>
+          <p>
+            Creating brighter futures for children in our community through 
+            education, mentorship, and unwavering support. Every child matters.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">&#102;</a>
+            <a href="#" aria-label="Instagram">&#105;</a>
+            <a href="#" aria-label="WhatsApp">&#119;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Our Programs</h3>
+          <ul>
+            <li><a href="about.html">Education Support</a></li>
+            <li><a href="about.html">Mentorship</a></li>
+            <li><a href="about.html">Community Events</a></li>
+            <li><a href="about.html">Skills Development</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <h3>Contact Us</h3>
+          <p>
+            <span class="contact-icon">&#128205;</span>
+            123 Community Lane, Springfield, IL 62701
+          </p>
+          <p>
+            <span class="contact-icon">&#128222;</span>
+            +1 (555) 123-4567
+          </p>
+          <p>
+            <span class="contact-icon">&#9993;</span>
+            info@brighthorizons.org
+          </p>
+          <p>
+            <span class="contact-icon">&#128336;</span>
+            Mon - Fri: 8:00 AM - 5:00 PM
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Bright Horizons Community Organization. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-Top Button -->
+  <button class="scroll-top" aria-label="Scroll to top">&#8593;</button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
