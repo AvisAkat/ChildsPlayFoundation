@@ -1,34 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Browse our gallery of children learning, playing, and thriving through our community programs and events.">
-  <title>Gallery - Bright Horizons Community Organization</title>
+  <meta name="description"
+    content="Child's Play Foundation - Creating brighter futures for every child through education, mentorship, and community support.">
+  <title>Child's Play Foundation</title>
+
+  <!-- site favicon -->
+  <link rel="icon" href="images/logo-icon-2.png" type="image/png" sizes="32x32">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
 
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 
+  <!-- Icons -->
+  <link rel="stylesheet" type="text/css" href="css/icon-font.min.css" />
+
+
   <style>
+    /* Fade-in keyframe for gallery filter animation */
     @keyframes fadeIn {
-      from { opacity: 0; transform: scale(0.95); }
-      to { opacity: 1; transform: scale(1); }
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
     }
   </style>
 </head>
+
 <body>
 
   <!-- ============ NAVIGATION ============ -->
   <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="container">
-      <a href="index.html" class="nav-logo" aria-label="Bright Horizons Home">
-        <div class="logo-icon">&#9733;</div>
-        Bright<span>Horizons</span>
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Child's Play Foundation Home">
+        <!-- <div class="logo-icon">&#9733;</div> -->
+        <img src="images/logo-icon.jpeg" alt="Child's Play Foundation Logo" class="logo-image logo-icon">
+        <span class="org-name"> Child's<span class="text-orange"> Play</span> Foundation</span>
       </a>
       <div class="nav-links">
         <a href="index.html">Home</a>
@@ -43,6 +65,8 @@
       </div>
     </div>
   </nav>
+
+  <!-- Mobile Navigation Overlay -->
   <div class="nav-overlay"></div>
 
   <!-- ============ PAGE HERO ============ -->
@@ -75,120 +99,190 @@
 
         <!-- Image 1 - Education -->
         <div class="gallery-item fade-in" data-category="education">
-          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500&h=375&fit=crop" 
-               alt="Children sitting at desks reading books during a classroom study session">
+          <img src="images/gallery/1.jpeg"
+            alt="Children sitting at desks reading books during a classroom study session">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Classroom Study Session</p>
           </div>
         </div>
 
         <!-- Image 2 - Events -->
         <div class="gallery-item fade-in" data-category="events">
-          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=500&h=375&fit=crop" 
-               alt="Children and families gathering at a community celebration event">
+          <img src="images/gallery/2.jpeg" alt="Children and families gathering at a community celebration event">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Community Celebration</p>
           </div>
         </div>
 
         <!-- Image 3 - Activities -->
         <div class="gallery-item fade-in" data-category="activities">
-          <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=500&h=375&fit=crop" 
-               alt="Children painting and creating colorful artwork during an art workshop">
+          <img src="images/gallery/21.jpeg"
+            alt="Children painting and creating colorful artwork during an art workshop">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Creative Arts Workshop</p>
           </div>
         </div>
 
         <!-- Image 4 - Education -->
         <div class="gallery-item fade-in" data-category="education">
-          <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?w=500&h=375&fit=crop" 
-               alt="A group of children reading books together in a library corner">
+          <img src="images/gallery/4.jpeg" alt="A group of children reading books together in a library corner">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Library Reading Hour</p>
           </div>
         </div>
 
         <!-- Image 5 - Events -->
         <div class="gallery-item fade-in" data-category="events">
-          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=500&h=375&fit=crop" 
-               alt="Children participating in outdoor games and sports activities">
+          <img src="images/gallery/5.jpeg" alt="Children participating in outdoor games and sports activities">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Sports Day Fun</p>
           </div>
         </div>
 
         <!-- Image 6 - Activities -->
         <div class="gallery-item fade-in" data-category="activities">
-          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=500&h=375&fit=crop" 
-               alt="Children working together on a hands-on science project">
+          <img src="images/gallery/6.jpeg" alt="Children working together on a hands-on science project">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Science Discovery</p>
           </div>
         </div>
 
         <!-- Image 7 - Education -->
         <div class="gallery-item fade-in" data-category="education">
-          <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=500&h=375&fit=crop" 
-               alt="A mentor helping a student with homework during an after-school session">
+          <img src="images/gallery/7.jpeg"
+            alt="A mentor helping a student with homework during an after-school session">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Tutoring Session</p>
           </div>
         </div>
 
         <!-- Image 8 - Events -->
         <div class="gallery-item fade-in" data-category="events">
-          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&h=375&fit=crop" 
-               alt="Community members and children enjoying a neighborhood festival together">
+          <img src="images/gallery/8.jpeg"
+            alt="Community members and children enjoying a neighborhood festival together">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Neighborhood Festival</p>
           </div>
         </div>
 
         <!-- Image 9 - Activities -->
         <div class="gallery-item fade-in" data-category="activities">
-          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&h=375&fit=crop" 
-               alt="Children learning to play musical instruments during a music workshop">
+          <img src="images/gallery/9.jpeg" alt="Children learning to play musical instruments during a music workshop">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Music Workshop</p>
           </div>
         </div>
 
         <!-- Image 10 - Education -->
         <div class="gallery-item fade-in" data-category="education">
-          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500&h=375&fit=crop" 
-               alt="Children focused on learning activities at a brightly decorated classroom">
+          <img src="images/gallery/29.jpeg"
+            alt="Children focused on learning activities at a brightly decorated classroom">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Learning Together</p>
           </div>
         </div>
 
         <!-- Image 11 - Events -->
         <div class="gallery-item fade-in" data-category="events">
-          <img src="https://images.unsplash.com/photo-1536337005238-94b997371b40?w=500&h=375&fit=crop" 
-               alt="Children and mentors gathering for a group photo at an awards ceremony">
+          <img src="images/gallery/28.jpeg"
+            alt="Children and mentors gathering for a group photo at an awards ceremony">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Awards Ceremony</p>
           </div>
         </div>
 
         <!-- Image 12 - Activities -->
         <div class="gallery-item fade-in" data-category="activities">
-          <img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?w=500&h=375&fit=crop" 
-               alt="Children planting seedlings in a community garden project">
+          <img src="images/gallery/27.jpeg" alt="Children planting seedlings in a community garden project">
           <div class="overlay">
-            <div class="zoom-icon">&#128269;</div>
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Community Garden</p>
+          </div>
+        </div>
+
+        <!-- Image 13 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="images/gallery/13.jpeg" alt="Children learning to play musical instruments during a music workshop">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Music Workshop</p>
+          </div>
+        </div>
+
+        <!-- Image 14 - Education -->
+        <div class="gallery-item fade-in" data-category="education">
+          <img src="images/gallery/14.jpeg"
+            alt="Children focused on learning activities at a brightly decorated classroom">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Learning Together</p>
+          </div>
+        </div>
+
+        <!-- Image 15 - Events -->
+        <div class="gallery-item fade-in" data-category="events">
+          <img src="images/gallery/15.jpeg"
+            alt="Children and mentors gathering for a group photo at an awards ceremony">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Awards Ceremony</p>
+          </div>
+        </div>
+
+        <!-- Image 16 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="images/gallery/16.jpeg" alt="Children planting seedlings in a community garden project">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Community Garden</p>
+          </div>
+        </div>
+
+        <!-- Image 17 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="images/gallery/17.jpeg" alt="Children learning to play musical instruments during a music workshop">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Music Workshop</p>
+          </div>
+        </div>
+
+        <!-- Image 18 - Education -->
+        <div class="gallery-item fade-in" data-category="education">
+          <img src="images/gallery/18.jpeg"
+            alt="Children focused on learning activities at a brightly decorated classroom">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Learning Together</p>
+          </div>
+        </div>
+
+        <!-- Image 19 - Events -->
+        <div class="gallery-item fade-in" data-category="events">
+          <img src="images/gallery/19.jpeg"
+            alt="Children and mentors gathering for a group photo at an awards ceremony">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
+            <p>Awards Ceremony</p>
+          </div>
+        </div>
+
+        <!-- Image 20 - Activities -->
+        <div class="gallery-item fade-in" data-category="activities">
+          <img src="images/gallery/20.jpeg" alt="Children planting seedlings in a community garden project">
+          <div class="overlay">
+            <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <p>Community Garden</p>
           </div>
         </div>
@@ -211,7 +305,7 @@
     <div class="container fade-in">
       <h2>Want to Learn More About Us?</h2>
       <p>
-        We'd love to hear from you. Reach out to learn more about our programs 
+        We'd love to hear from you. Reach out to learn more about our programs
         and how we support the children in our community.
       </p>
       <div class="cta-buttons">
@@ -219,7 +313,7 @@
           About Us &#8594;
         </a>
         <a href="contact.html" class="btn btn-orange">
-          Contact Us &#128231;
+          Contact Us <img src="images/icons/mail-03.png" style="width: 20px; height: 24px;margin-right: 7px;">
         </a>
       </div>
     </div>
@@ -229,21 +323,25 @@
   <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer-grid">
+        <!-- Column 1: About -->
         <div class="footer-col footer-about">
           <div class="footer-logo">
-            <div class="logo-icon">&#9733;</div>
-            Bright Horizons
+            <img src="images/logo-icon.jpeg" alt="Child's Play Foundation Logo" class="logo-image logo-icon">
+            Child's Play Foundation
           </div>
           <p>
-            Creating brighter futures for children in our community through 
+            Creating brighter futures for children in our community through
             education, mentorship, and unwavering support. Every child matters.
           </p>
           <div class="social-links">
-            <a href="#" aria-label="Facebook">&#102;</a>
-            <a href="#" aria-label="Instagram">&#105;</a>
-            <a href="#" aria-label="WhatsApp">&#119;</a>
+            <a href="#" aria-label="Facebook" title="facebook">&#102;</a>
+            <a href="#" aria-label="Instagram" title="instagram"><img src="images/icons/instagram-sm.png"
+                alt="Instagram" style="width: 17px; height: 17px;"></a>
+            <a href="#" aria-label="LinkedIn" title="linkedin">in</a>
           </div>
         </div>
+
+        <!-- Column 2: Quick Links -->
         <div class="footer-col">
           <h3>Quick Links</h3>
           <ul>
@@ -253,6 +351,8 @@
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
+
+        <!-- Column 3: Programs -->
         <div class="footer-col">
           <h3>Our Programs</h3>
           <ul>
@@ -262,30 +362,33 @@
             <li><a href="about.html">Skills Development</a></li>
           </ul>
         </div>
+
+        <!-- Column 4: Contact Info -->
         <div class="footer-col footer-contact">
           <h3>Contact Us</h3>
           <p>
-            <span class="contact-icon">&#128205;</span>
-            123 Community Lane, Springfield, IL 62701
+            <span class="contact-icon"><img src="images/icons/location-02.png"
+                style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            East Legon
           </p>
           <p>
-            <span class="contact-icon">&#128222;</span>
-            +1 (555) 123-4567
+            <span class="contact-icon"><img src="images/icons/contact.png"
+                style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            +233 (0) 123 - 456 - 789
           </p>
           <p>
-            <span class="contact-icon">&#9993;</span>
-            info@brighthorizons.org
-          </p>
-          <p>
-            <span class="contact-icon">&#128336;</span>
-            Mon - Fri: 8:00 AM - 5:00 PM
+            <span class="contact-icon"><img src="images/icons/mail-03.png"
+                style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            info@childsplayfoundation.org
           </p>
         </div>
       </div>
     </div>
+
+    <!-- Footer Bottom -->
     <div class="footer-bottom">
       <div class="container">
-        <p>&copy; 2026 Bright Horizons Community Organization. All rights reserved.</p>
+        <p>&copy; 2026 Child's Play Foundation. All rights reserved.</p>
       </div>
     </div>
   </footer>
@@ -296,4 +399,5 @@
   <!-- Main JavaScript -->
   <script src="js/script.js"></script>
 </body>
+
 </html>

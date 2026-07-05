@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact Bright Horizons Community Organization - get in touch with us to learn more about our programs and activities.">
-  <title>Contact Us - Bright Horizons Community Organization</title>
+  <meta name="description" content="Child's Play Foundation - Creating brighter futures for every child through education, mentorship, and community support.">
+  <title>Child's Play Foundation</title>
+
+  <!-- site favicon -->
+  <link rel="icon" href="images/logo-icon-2.png" type="image/png" sizes="32x32">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +17,12 @@
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
 
+  <!-- Icons -->
+  <link rel="stylesheet" type="text/css" href="css/icon-font.min.css" />
+
+
   <style>
+    /* Fade-in keyframe for gallery filter animation */
     @keyframes fadeIn {
       from { opacity: 0; transform: scale(0.95); }
       to { opacity: 1; transform: scale(1); }
@@ -26,9 +34,11 @@
   <!-- ============ NAVIGATION ============ -->
   <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="container">
-      <a href="index.html" class="nav-logo" aria-label="Bright Horizons Home">
-        <div class="logo-icon">&#9733;</div>
-        Bright<span>Horizons</span>
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Child's Play Foundation Home">
+        <!-- <div class="logo-icon">&#9733;</div> -->
+        <img src="images/logo-icon.jpeg" alt="Child's Play Foundation Logo" class="logo-image logo-icon">
+        <span class="org-name"> Child's<span class="text-orange"> Play</span> Foundation</span>
       </a>
       <div class="nav-links">
         <a href="index.html">Home</a>
@@ -43,6 +53,8 @@
       </div>
     </div>
   </nav>
+
+  <!-- Mobile Navigation Overlay -->
   <div class="nav-overlay"></div>
 
   <!-- ============ PAGE HERO ============ -->
@@ -67,39 +79,39 @@
         <div class="contact-info-cards fade-in">
           <!-- Address -->
           <div class="info-card">
-            <div class="info-icon icon-blue">&#128205;</div>
+            <div class="info-icon icon-blue"><img src="images/icons/location-02-blue.png" alt="Location"></div>
             <div>
               <h4>Our Address</h4>
-              <p>123 Community Lane<br>Springfield, IL 62701</p>
+              <p>East Legon<br>Accra, Ghana</p>
             </div>
           </div>
 
           <!-- Phone -->
           <div class="info-card">
-            <div class="info-icon icon-orange">&#128222;</div>
+            <div class="info-icon icon-orange"><img src="images/icons/contact-orange.png" alt="Phone"></div>
             <div>
               <h4>Phone Number</h4>
-              <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+              <p>+233 (0) 123 - 456 - 789<br>+233 (0) 987 - 654 - 321</p>
             </div>
           </div>
 
           <!-- Email -->
           <div class="info-card">
-            <div class="info-icon icon-green">&#9993;</div>
+            <div class="info-icon icon-green"><img src="images/icons/mail-01-green.png" alt="Email"></div>
             <div>
               <h4>Email Address</h4>
-              <p>info@brighthorizons.org<br>programs@brighthorizons.org</p>
+              <p>info@childsplayfoundation.org<br>programs@childsplayfoundation.org</p>
             </div>
           </div>
 
           <!-- Office Hours -->
-          <div class="info-card">
-            <div class="info-icon icon-purple">&#128336;</div>
+          <!-- <div class="info-card">
+            <div class="info-icon icon-purple"><img src="images/icons/clock-purple.png" alt="Office Hours"></div>
             <div>
               <h4>Office Hours</h4>
               <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM<br>Sunday: Closed</p>
             </div>
-          </div>
+          </div> -->
         </div>
 
         <!-- Contact Form -->
@@ -160,7 +172,7 @@
       <div class="map-placeholder" role="img" aria-label="Map showing the location of Bright Horizons Community Organization">
         <div class="map-icon">&#127759;</div>
         <h3 style="font-size: 1.2rem; margin-bottom: 5px; color: var(--dark-gray);">Find Us Here</h3>
-        <p>123 Community Lane, Springfield, IL 62701</p>
+        <p>East Legon, Accra, Ghana</p>
         <p style="margin-top: 10px; font-size: 0.85rem;">Map integration available with Google Maps API</p>
       </div>
     </div>
@@ -217,7 +229,7 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-content">
-              At this time, Bright Horizons Community Organization operates as a self-sustaining 
+              At this time, Child's Play Foundation operates as a self-sustaining 
               community initiative and is not actively seeking donations or sponsorships. Our focus 
               is on providing direct support and services to children. If you are interested in 
               supporting our mission in other ways, please contact us to discuss partnership 
@@ -234,9 +246,9 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-content">
-              You can reach us through multiple channels. Call us at +1 (555) 123-4567, 
-              email us at info@brighthorizons.org, or visit our office at 123 Community Lane, 
-              Springfield, IL 62701 during business hours (Monday to Friday, 8:00 AM to 5:00 PM). 
+              You can reach us through multiple channels. Call us at +233 (0) 123 - 456 - 789, 
+              email us at info@childsplayfoundation.org, or visit our office at 
+              East Legon, Accra. 
               You can also fill out the contact form on this page, and we'll respond as quickly 
               as possible.
             </div>
@@ -293,7 +305,7 @@
           About Us &#8594;
         </a>
         <a href="gallery.html" class="btn btn-orange">
-          See Our Gallery &#128247;
+          See Our Gallery <img src="images/icons/images-icon.png" style="width: 20px; height: 17px;margin-right: 7px;">
         </a>
       </div>
     </div>
@@ -303,21 +315,24 @@
   <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer-grid">
+        <!-- Column 1: About -->
         <div class="footer-col footer-about">
           <div class="footer-logo">
-            <div class="logo-icon">&#9733;</div>
-            Bright Horizons
+            <img src="images/logo-icon.jpeg" alt="Child's Play Foundation Logo" class="logo-image logo-icon">
+            Child's Play Foundation
           </div>
           <p>
             Creating brighter futures for children in our community through 
             education, mentorship, and unwavering support. Every child matters.
           </p>
           <div class="social-links">
-            <a href="#" aria-label="Facebook">&#102;</a>
-            <a href="#" aria-label="Instagram">&#105;</a>
-            <a href="#" aria-label="WhatsApp">&#119;</a>
+            <a href="#" aria-label="Facebook" title="facebook">&#102;</a>
+            <a href="#" aria-label="Instagram" title="instagram"><img src="images/icons/instagram-sm.png" alt="Instagram" style="width: 17px; height: 17px;"></a>
+            <a href="#" aria-label="LinkedIn" title="linkedin">in</a>
           </div>
         </div>
+
+        <!-- Column 2: Quick Links -->
         <div class="footer-col">
           <h3>Quick Links</h3>
           <ul>
@@ -327,6 +342,8 @@
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
+
+        <!-- Column 3: Programs -->
         <div class="footer-col">
           <h3>Our Programs</h3>
           <ul>
@@ -336,30 +353,30 @@
             <li><a href="about.html">Skills Development</a></li>
           </ul>
         </div>
+
+        <!-- Column 4: Contact Info -->
         <div class="footer-col footer-contact">
           <h3>Contact Us</h3>
           <p>
-            <span class="contact-icon">&#128205;</span>
-            123 Community Lane, Springfield, IL 62701
+            <span class="contact-icon"><img src="images/icons/location-02.png" style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            East Legon
           </p>
           <p>
-            <span class="contact-icon">&#128222;</span>
-            +1 (555) 123-4567
+            <span class="contact-icon"><img src="images/icons/contact.png" style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            +233 (0) 123 - 456 - 789
           </p>
           <p>
-            <span class="contact-icon">&#9993;</span>
-            info@brighthorizons.org
-          </p>
-          <p>
-            <span class="contact-icon">&#128336;</span>
-            Mon - Fri: 8:00 AM - 5:00 PM
+            <span class="contact-icon"><img src="images/icons/mail-03.png" style="width: 20px; height: 24px;margin-right: 7px;"></span>
+            info@childsplayfoundation.org
           </p>
         </div>
       </div>
     </div>
+
+    <!-- Footer Bottom -->
     <div class="footer-bottom">
       <div class="container">
-        <p>&copy; 2026 Bright Horizons Community Organization. All rights reserved.</p>
+        <p>&copy; 2026 Child's Play Foundation. All rights reserved.</p>
       </div>
     </div>
   </footer>
