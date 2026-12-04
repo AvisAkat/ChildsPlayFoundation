@@ -461,7 +461,9 @@ input, textarea, select {
   margin-bottom: 60px;
 }
 
-.section-header .section-label {
+.section-header .section-label,
+.about-story .section-label,
+.why-text .section-label {
   display: inline-block;
   background: rgba(30, 136, 229, 0.1);
   color: var(--primary);
@@ -474,14 +476,18 @@ input, textarea, select {
   margin-bottom: 12px;
 }
 
-.section-header h2 {
+.section-header h2,
+.about-story h2,
+.why-text h2 {
   font-size: 2.2rem;
   font-weight: 700;
   color: var(--dark-gray);
   margin-bottom: 15px;
 }
 
-.section-header p {
+.section-header p,
+.about-story p,
+.why-text p {
   font-size: 1.05rem;
   color: var(--text-secondary);
   max-width: 600px;
@@ -1273,7 +1279,7 @@ input, textarea, select {
 /* Core Values */
 .values-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
 
