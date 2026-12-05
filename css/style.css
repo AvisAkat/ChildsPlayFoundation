@@ -1813,28 +1813,192 @@ input, textarea, select {
   box-shadow: var(--shadow-lg);
 }
 
-.event-video-card video {
+.event-video-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--dark-gray);
+  cursor: pointer;
+}
+
+.event-video-trigger::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 35%, rgba(0, 0, 0, 0.58));
+  transition: var(--transition);
+  pointer-events: none;
+}
+
+.event-video-trigger img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  background: var(--dark-gray);
+  transition: transform 0.4s ease;
+}
+
+.event-video-trigger:hover img,
+.event-video-trigger:focus-visible img {
+  transform: scale(1.05);
+}
+
+.event-video-trigger:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: -3px;
+}
+
+.event-video-play {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 2px solid var(--white);
+  border-radius: 50px;
+  background: rgba(0, 0, 0, 0.12);
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  transition: var(--transition);
+}
+
+.event-video-trigger:hover .event-video-play,
+.event-video-trigger:focus-visible .event-video-play {
+  background: rgba(255, 255, 255, 0.22);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.event-video-play-icon {
+  width: 0;
+  height: 0;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 11px solid currentColor;
 }
 
 .event-video-copy {
-  padding: 22px 24px 24px;
+  padding: 16px 20px 18px;
 }
 
 .event-video-copy h3 {
   color: var(--dark-gray);
-  font-size: 1.15rem;
-  margin-bottom: 8px;
+  font-size: 1.05rem;
 }
 
-.event-video-copy p {
-  color: var(--text-secondary);
-  font-size: 0.92rem;
-  line-height: 1.6;
+.event-video-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: min(1000px, calc(100vw - 32px));
+  max-width: none;
+  max-height: 92vh;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-lg);
+  background: #080808;
+  color: var(--white);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+  transform: translate(-50%, -50%);
+}
+
+.event-video-dialog::backdrop {
+  background: rgba(10, 18, 30, 0.88);
+  backdrop-filter: blur(5px);
+}
+
+.event-video-dialog-content {
+  position: relative;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.event-video-dialog-close {
+  position: absolute;
+  z-index: 2;
+  top: 9px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0);
+  color: var(--white);
+  font-size: 1.6rem;
+  line-height: 1;
+  transition: var(--transition);
+}
+
+.event-video-dialog-close:hover,
+.event-video-dialog-close:focus-visible {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.event-video-dialog video {
+  display: block;
+  width: 100%;
+  max-height: 92vh;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  object-fit: contain;
+}
+
+.event-video-stage {
+  position: relative;
+}
+
+.event-video-dialog-nav {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 64px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--white);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.event-video-dialog-nav:hover {
+  opacity: 0.75;
+}
+
+.event-video-dialog-nav:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 2px;
+}
+
+.event-video-dialog-nav:active {
+  opacity: 0.55;
+}
+
+.event-video-dialog-prev {
+  left: 12px;
+}
+
+.event-video-dialog-next {
+  right: 12px;
 }
 
 /* Lightbox */
@@ -2443,6 +2607,28 @@ input, textarea, select {
 
   .event-videos-grid {
     grid-template-columns: 1fr;
+  }
+
+  .event-video-dialog {
+    width: calc(100vw - 24px);
+    max-height: 94vh;
+  }
+
+  .event-video-dialog video {
+    max-height: 94vh;
+  }
+
+  .event-video-dialog-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .event-video-dialog-prev {
+    left: 8px;
+  }
+
+  .event-video-dialog-next {
+    right: 8px;
   }
 
   .footer-grid {

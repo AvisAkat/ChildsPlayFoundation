@@ -268,8 +268,90 @@ document.addEventListener('DOMContentLoaded', function () {
     if (e.key === 'ArrowLeft') prevImage();
   });
 
+  /* ---- 7. EVENT VIDEO PLAYER ---- */
+  const eventVideoTriggers = Array.from(document.querySelectorAll('.event-video-trigger'));
+  const eventVideoDialog = document.querySelector('#event-video-dialog');
+  const eventVideoPlayer = eventVideoDialog ? eventVideoDialog.querySelector('video') : null;
+  const eventVideoSource = eventVideoPlayer ? eventVideoPlayer.querySelector('source') : null;
+  const eventVideoClose = eventVideoDialog
+    ? eventVideoDialog.querySelector('.event-video-dialog-close')
+    : null;
+  const eventVideoPrevious = eventVideoDialog
+    ? eventVideoDialog.querySelector('.event-video-dialog-prev')
+    : null;
+  const eventVideoNext = eventVideoDialog
+    ? eventVideoDialog.querySelector('.event-video-dialog-next')
+    : null;
+  let currentEventVideoIndex = 0;
 
-  /* ---- 7. FAQ ACCORDION ---- */
+  if (
+    eventVideoTriggers.length > 0 &&
+    eventVideoDialog &&
+    eventVideoPlayer &&
+    eventVideoSource
+  ) {
+    function playEventVideo(index) {
+      currentEventVideoIndex = (index + eventVideoTriggers.length) % eventVideoTriggers.length;
+      const trigger = eventVideoTriggers[currentEventVideoIndex];
+      eventVideoPlayer.pause();
+      eventVideoPlayer.currentTime = 0;
+      eventVideoSource.src = trigger.dataset.videoSrc;
+      eventVideoPlayer.load();
+      eventVideoPlayer.play().catch(function (error) {
+        if (eventVideoDialog.open && error.name !== 'AbortError') {
+          console.error('Unable to play the event video:', error);
+        }
+      });
+    }
+
+    eventVideoTriggers.forEach(function (trigger, index) {
+      trigger.addEventListener('click', function () {
+        eventVideoDialog.showModal();
+        playEventVideo(index);
+      });
+    });
+
+    function closeEventVideoDialog() {
+      eventVideoDialog.close();
+    }
+
+    if (eventVideoClose) eventVideoClose.addEventListener('click', closeEventVideoDialog);
+    if (eventVideoPrevious) {
+      eventVideoPrevious.addEventListener('click', function () {
+        playEventVideo(currentEventVideoIndex - 1);
+      });
+    }
+    if (eventVideoNext) {
+      eventVideoNext.addEventListener('click', function () {
+        playEventVideo(currentEventVideoIndex + 1);
+      });
+    }
+
+    eventVideoDialog.addEventListener('click', function (event) {
+      if (event.target === eventVideoDialog) closeEventVideoDialog();
+    });
+
+    eventVideoDialog.addEventListener('close', function () {
+      eventVideoPlayer.pause();
+      eventVideoPlayer.currentTime = 0;
+      eventVideoSource.removeAttribute('src');
+      eventVideoPlayer.load();
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (!eventVideoDialog.open) return;
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        playEventVideo(currentEventVideoIndex - 1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        playEventVideo(currentEventVideoIndex + 1);
+      }
+    });
+  }
+
+
+  /* ---- 8. FAQ ACCORDION ---- */
   const faqItems = document.querySelectorAll('.faq-item');
 
   faqItems.forEach(function (item) {
