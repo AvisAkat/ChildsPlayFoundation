@@ -41,6 +41,46 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  /* ---- CEO APPRECIATION VIDEO DIALOG ---- */
+  const appreciationTrigger = document.querySelector('.ceo-appreciation-video');
+  const appreciationDialog = document.querySelector('#ceo-appreciation-dialog');
+  const appreciationDialogClose = appreciationDialog
+    ? appreciationDialog.querySelector('.ceo-video-dialog-close')
+    : null;
+  const appreciationDialogVideo = appreciationDialog
+    ? appreciationDialog.querySelector('video')
+    : null;
+
+  if (appreciationTrigger && appreciationDialog && appreciationDialogVideo) {
+    appreciationTrigger.addEventListener('click', function () {
+      appreciationDialog.showModal();
+      appreciationDialogVideo.play().catch(function (error) {
+        if (appreciationDialog.open && error.name !== 'AbortError') {
+          console.error('Unable to play the appreciation video:', error);
+        }
+      });
+    });
+
+    function closeAppreciationDialog() {
+      appreciationDialog.close();
+    }
+
+    function resetAppreciationVideo() {
+      appreciationDialogVideo.pause();
+      appreciationDialogVideo.currentTime = 0;
+    }
+
+    if (appreciationDialogClose) {
+      appreciationDialogClose.addEventListener('click', closeAppreciationDialog);
+    }
+
+    appreciationDialog.addEventListener('click', function (event) {
+      if (event.target === appreciationDialog) closeAppreciationDialog();
+    });
+
+    appreciationDialog.addEventListener('close', resetAppreciationVideo);
+  }
+
 
   /* ---- 2. ACTIVE NAVIGATION HIGHLIGHTING ---- */
   // Get current page filename

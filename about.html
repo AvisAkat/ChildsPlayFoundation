@@ -133,15 +133,30 @@
             <em>Mr. Hammond, for your love, support, and good heart. You are greatly appreciated!</em>
           </p>
         </div>
-        <div class="ceo-appreciation-video">
-          <video controls preload="metadata" poster="images/about-us-img.jpeg">
-            <source src="videos/appreciation-video.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-        </div>
-        
+        <button class="ceo-appreciation-video" type="button" aria-haspopup="dialog"
+          aria-controls="ceo-appreciation-dialog">
+          <img src="images/appreciation-img.jpeg"
+            alt="Mr. Hammond being celebrated by the community">
+          <span class="ceo-appreciation-play">
+            <span class="ceo-appreciation-play-icon" aria-hidden="true"></span>
+            Play Video
+          </span>
+        </button>
       </div>
     </div>
+
+    <dialog class="ceo-video-dialog" id="ceo-appreciation-dialog" aria-labelledby="ceo-video-dialog-title">
+      <div class="ceo-video-dialog-content">
+        <div class="ceo-video-dialog-header">
+          <h2 id="ceo-video-dialog-title">Appreciation for Mr. Hammond</h2>
+          <button class="ceo-video-dialog-close" type="button" aria-label="Close video">&times;</button>
+        </div>
+        <video controls playsinline preload="none">
+          <source src="videos/appreciation-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </dialog>
   </section>
 
   <!-- ============ MISSION & VISION ============ -->
