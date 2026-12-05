@@ -1430,6 +1430,7 @@ input, textarea, select {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1px;
+  margin-bottom: 12px;
 }
 
 .ceo-appreciation-copy h2 {
