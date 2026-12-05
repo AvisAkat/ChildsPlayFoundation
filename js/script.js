@@ -164,6 +164,33 @@ document.addEventListener('DOMContentLoaded', function () {
   /* ---- 5. GALLERY FILTERING ---- */
   const filterButtons = document.querySelectorAll('.filter-btn');
   const galleryItems = document.querySelectorAll('.gallery-item');
+  const galleryLoadMoreButton = document.querySelector('#gallery-load-more');
+  const initialGalleryItemCount = 24;
+  const galleryItemsPerLoad = 12;
+  let loadedGalleryItemCount = Math.min(initialGalleryItemCount, galleryItems.length);
+
+  if (galleryLoadMoreButton) {
+    galleryItems.forEach(function (item, index) {
+      if (index >= loadedGalleryItemCount) item.classList.add('load-more-hidden');
+    });
+
+    galleryLoadMoreButton.hidden = loadedGalleryItemCount >= galleryItems.length;
+    galleryLoadMoreButton.addEventListener('click', function () {
+      const nextGalleryItemCount = Math.min(
+        loadedGalleryItemCount + galleryItemsPerLoad,
+        galleryItems.length
+      );
+
+      Array.from(galleryItems)
+        .slice(loadedGalleryItemCount, nextGalleryItemCount)
+        .forEach(function (item) {
+          item.classList.remove('load-more-hidden');
+        });
+
+      loadedGalleryItemCount = nextGalleryItemCount;
+      galleryLoadMoreButton.hidden = loadedGalleryItemCount >= galleryItems.length;
+    });
+  }
 
   filterButtons.forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -200,7 +227,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function getVisibleItems() {
     return Array.from(galleryItems).filter(function (item) {
-      return !item.classList.contains('hidden');
+      return !item.classList.contains('hidden') &&
+        !item.classList.contains('load-more-hidden');
     });
   }
 

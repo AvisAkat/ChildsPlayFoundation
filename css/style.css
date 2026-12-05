@@ -1722,6 +1722,11 @@ input, textarea, select {
   gap: 20px;
 }
 
+.gallery-load-more-container {
+  margin-top: 32px;
+  text-align: center;
+}
+
 .gallery-item {
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -1733,6 +1738,10 @@ input, textarea, select {
 }
 
 .gallery-item.hidden {
+  display: none;
+}
+
+.gallery-item.load-more-hidden {
   display: none;
 }
 

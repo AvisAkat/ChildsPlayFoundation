@@ -95,7 +95,7 @@
       </div> -->
 
       <!-- Gallery Grid -->
-      <div class="gallery-grid">
+      <div class="gallery-grid" id="gallery-grid">
 
         <!-- Image 1 - Education -->
         <div class="gallery-item fade-in" data-category="education">
@@ -379,7 +379,7 @@
 
         <!-- Image 31 -->
         <div class="gallery-item fade-in" data-category="activities">
-          <img src="images/gallery/38.jpeg" alt="Children planting seedlings in a community garden project" loading="lazy">
+          <img src="images/gallery/38.jpeg" alt="Children planting" loading="lazy">
           <div class="overlay">
             <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <!-- <p>Community Garden</p> -->
@@ -388,13 +388,18 @@
 
         <!-- Image 32 -->
         <div class="gallery-item fade-in" data-category="activities">
-          <img src="images/gallery/3.jpeg" alt="Children planting seedlings in a community garden project" loading="lazy">
+          <img src="images/gallery/3.jpeg" alt="Children" loading="lazy">
           <div class="overlay">
             <div class="zoom-icon"><img src="images/icons/view.png" alt="Zoom Icon" /></div>
             <!-- <p>Community Garden</p> -->
           </div>
         </div>
 
+      </div>
+      <div class="gallery-load-more-container">
+        <button class="btn btn-primary" id="gallery-load-more" type="button" aria-controls="gallery-grid" hidden>
+          Load More Images
+        </button>
       </div>
     </div>
   </section>
