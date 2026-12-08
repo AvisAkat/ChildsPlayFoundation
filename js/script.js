@@ -441,19 +441,29 @@ document.addEventListener('DOMContentLoaded', function () {
       }
 
       if (isValid) {
-        // Show success message
-        contactForm.reset();
-        if (successMessage) {
-          successMessage.classList.add('visible');
-          // Hide success message after 5 seconds
-          setTimeout(function () {
-            successMessage.classList.remove('visible');
-          }, 5000);
-        }
-        // Scroll to success message
-        if (successMessage) {
-          successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
+        const formData = new URLSearchParams(new FormData(contactForm));
+        fetch(contactForm.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: formData.toString()
+        }).then(function (response) {
+          if (!response.ok) {
+            throw new Error('Form submission failed');
+          }
+          contactForm.reset();
+          if (successMessage) {
+            successMessage.classList.add('visible');
+            setTimeout(function () {
+              successMessage.classList.remove('visible');
+            }, 5000);
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }).catch(function () {
+          if (successMessage) {
+            successMessage.innerHTML = '<span>We could not send your message. Please call or email us instead.</span>';
+            successMessage.classList.add('visible');
+          }
+        });
       }
     });
   }
