@@ -1627,6 +1627,15 @@ input, textarea, select {
   color: var(--text-secondary);
 }
 
+#mentorship-programs,
+#community-events,
+#wellness-programs,
+#skills-development {
+    scroll-margin-top: 40vh;
+}
+
+
+
 /* Why Our Work Matters */
 .why-section .why-content {
   display: grid;
